@@ -291,7 +291,6 @@ Backend runs on `http://localhost:8080`.
 ### Frontend Setup & Run
 ```powershell
 cd frontend
-cp .env.example .env
 npm install
 npm run dev
 ```
@@ -363,10 +362,13 @@ mvn test
 
 ## 8. Test Credentials & Verification
 
-- **Organization Account**: Sign up directly via `/signup` on the UI (or `POST /api/auth/signup`).
-- **Platform Admin Account**: Configured via `ADMIN_SEED_EMAIL` and `ADMIN_SEED_PASSWORD` environment variables (never hardcoded in source code). See `.env.example` for sample development values.
+### Organization Account
+- Register a new organization using the `/signup` page.
+- Login using the registered organization email and password.
 
----
+### Platform Admin Account
+- Admin credentials are configured using `ADMIN_SEED_EMAIL` and `ADMIN_SEED_PASSWORD` environment variables.
+- Refer to `.env.example` for configuration instructions. Do not use production credentials in development.
 
 ## 9. Project Status Notes
 
